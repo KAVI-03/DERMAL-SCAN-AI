@@ -9,7 +9,8 @@ model. The pipeline includes face detection using Haar Cascades, custom preproce
 augmentation, and classification with percentage predictions. A web-based frontend will enable
 users to upload images and visualize aging signs with annotated bounding boxes and labels.
 
-Outcomes:
+# Outcomes:
+
 ● Detect and localize facial features indicating aging.
 
 ● Classify detected features into categories like wrinkles, dark spots, puffy eyes, and clear skin
