@@ -11,12 +11,17 @@ users to upload images and visualize aging signs with annotated bounding boxes a
 
 Outcomes:
 ● Detect and localize facial features indicating aging.
+
 ● Classify detected features into categories like wrinkles, dark spots, puffy eyes, and clear skin
 using a trained CNN model.
+
 ● Train and evaluate an EfficientNetB0 model for robust classification.
+
 ● Build a web-based frontend for uploading facial images and viewing annotated outputs.
+
 ● Integrate a backend pipeline that processes input images and returns annotated
 results.
+
 ● Export annotated outputs and logs for documentation or analysis.
 
 ➡️ [Click here to open the dataset on Google Drive]
